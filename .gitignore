@@ -1,0 +1,7 @@
+.db
+
+venv/
+.venv
+
+__pycahce__/
+*.pyc
